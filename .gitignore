@@ -1,0 +1,95 @@
+# ============================================
+# Geoify - GEO 内容优化工具 Git 忽略规则
+# ============================================
+
+# -------- 敏感配置 --------
+# 项目配置（包含 WordPress 密码、API Key 等敏感信息）
+.geoify/config.json
+.geoify/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# -------- 生成内容 --------
+# 文章输出目录（自动生成的草稿、配图、Schema 等）
+articles/*/
+!articles/.gitkeep
+
+# 生成的图片
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+!**/template-images/**/
+!**/assets/images/**
+
+# 分析报告和素材（用户自己决定是否提交）
+_analysis/
+_knowledge_base/
+materials/
+profile/
+
+# -------- Node.js --------
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 构建输出
+dist/
+build/
+out/
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# -------- 日志 --------
+logs/
+*.log
+
+# -------- 系统文件 --------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+# -------- IDE/编辑器 --------
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# -------- 临时文件 --------
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/

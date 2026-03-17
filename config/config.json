@@ -1,0 +1,64 @@
+{
+  "_comment": "Geoify 配置文件 - 修改后放到项目根目录的 .geoify/config.json",
+  
+  "wordpress": {
+    "sites": [
+      {
+        "name": "main",
+        "label": "主站点",
+        "url": "https://chinahandbagfactory.com/",
+        "username": "admin@qq.com",
+        "password": "Jks6 UsGg A3kX 0ycw 7dpr xsxy",
+        "default_category": 1,
+        "default_tags": [],
+        "default_status": "draft",
+        "featured_image_size": "full",
+        "format": {
+          "editor_type": "gutenberg",
+          "convert_markdown": true,
+          "add_block_classes": true,
+          "code_highlight": "syntaxhighlighter"
+        }
+      }
+    ]
+  },
+
+  "image_generation": {
+    "_comment": "图片生成配置，优先级: openclaw > openai > unsplash > local",
+    
+    "priority": ["openclaw", "openai", "unsplash"],
+    
+    "openclaw": {
+      "enabled": true,
+      "model": "auto",
+      "size": "1792x1024",
+      "fallback_on_error": true
+    },
+    
+    "openai": {
+      "enabled": true,
+      "api_key": "sk-your-openai-api-key",
+      "model": "dall-e-3",
+      "size": "1792x1024",
+      "quality": "standard",
+      "style": "vivid"
+    },
+    
+    "unsplash": {
+      "enabled": false,
+      "access_key": "your-unsplash-access-key",
+      "orientation": "landscape"
+    }
+  },
+
+  "default_author": {
+    "name": "作者名称",
+    "bio": "作者简介",
+    "avatar": "https://example.com/avatar.jpg"
+  },
+
+  "content_defaults": {
+    "language": "zh-CN",
+    "timezone": "Asia/Shanghai"
+  }
+}
